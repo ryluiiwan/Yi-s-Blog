@@ -23,7 +23,7 @@ weight: 50
 <!-- douban start -->
 
 ### 📚 最近的豆瓣动态（自动更新）
-_Last update: 2026-12-16 13:05:42_
+_Last update: 2026-12-17 07:58:42_
 
 - [读过蛇结](https://book.douban.com/subject/37279279/)  (2026-12-11)
 - [读过大明王朝1566](https://book.douban.com/subject/26925171/)  (2026-12-11)
