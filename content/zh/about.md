@@ -23,9 +23,18 @@ weight: 50
 <!-- douban start -->
 
 ### 📚 最近的豆瓣动态（自动更新）
-_Last update: 2026-12-23 08:13:44_
+_Last update: 2026-12-24 08:14:35_
 
-
+- [读过蛇结](https://book.douban.com/subject/37279279/)  (2026-12-11)
+- [读过大明王朝1566](https://book.douban.com/subject/26925171/)  (2026-12-11)
+- [读过情迷佛罗伦萨](https://book.douban.com/subject/24737038/)  (2026-10-24)
+- [看过绝望写手 第二季](https://movie.douban.com/subject/35524211/)  (2026-10-24)
+- [看过绝望写手 第一季](https://movie.douban.com/subject/35445834/)  (2026-10-23)
+- [读过隐谷路](https://book.douban.com/subject/35599712/)  (2026-10-18)
+- [读过存在主义心理治疗](https://book.douban.com/subject/26304954/)  (2026-10-07)
+- [看过逃出绝命镇](https://movie.douban.com/subject/26688480/)  (2026-10-06)
+- [读过源泉（珍藏版）](https://book.douban.com/subject/34942548/)  (2026-08-30)
+- [读过控糖革命](https://book.douban.com/subject/36707112/)  (2026-08-08)
 
 <!-- douban end -->
 
