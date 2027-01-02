@@ -23,7 +23,7 @@ weight: 50
 <!-- douban start -->
 
 ### 📚 最近的豆瓣动态（自动更新）
-_Last update: 2027-01-01 09:11:49_
+_Last update: 2027-01-02 08:44:25_
 
 - [读过天真的人类学家](https://book.douban.com/subject/6712255/)  (2026-12-27)
 - [读过蛇结](https://book.douban.com/subject/37279279/)  (2026-12-11)
